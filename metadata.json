@@ -1,0 +1,6 @@
+{
+  "name": "API Security Lab",
+  "description": "Interactive API penetration testing portfolio and lab writeup repository documenting PortSwigger Web Security Academy API Testing exploits, Burp Suite HTTP analysis, and live attack simulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
